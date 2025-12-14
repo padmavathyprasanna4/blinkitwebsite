@@ -1,0 +1,185 @@
+[
+  {
+    "id": 1,
+    "name": "INK BLUE PEN",
+    "group": "product",
+    "category": "Pens & Notebooks",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product1.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 2,
+    "name": "Fruits and Vegetables",
+    "group": "product",
+    "category": "Fresh Vegetables",
+    "price": 30,
+    "image": "Blinkitimages/productimages/product2.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 3,
+    "name": "Vegetable Carrot 1KG",
+    "group": "product",
+    "category": "Fresh Vegetables",
+    "price": 20,
+    "image": "Blinkitimages/productimages/product3.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 4,
+    "name": "Fortune Oil 250g",
+    "group": "product",
+    "category": "Cleaning Supplies",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product4.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 5,
+    "name": "Green Grapes 1KG",
+    "group": "product",
+    "category": "Fresh Fruits",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product5.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 6,
+    "name": "Dairy and Breakfast",
+    "group": "product",
+    "category": "Dairy & Breakfast",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product6.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 7,
+    "name": "Lyson Sanitizer 1Ltr",
+    "group": "product",
+    "category": "Cleaning Supplies",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product7.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 8,
+    "name": "The Johnsson wallpaper",
+    "group": "product",
+    "category": "Home & Decor",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product8.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 9,
+    "name": "Airpod Band",
+    "group": "product",
+    "category": "Electronics",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product9.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+
+  
+
+  {
+    "id": 10,
+    "name": "INK BLUE PEN",
+    "group": "stationary",
+    "category": "Pens & Notebooks",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product1.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 11,
+    "name": "Marker combo sets",
+    "group": "stationary",
+    "category": "Art & Craft",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product10.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 12,
+    "name": "INK GOLDEN PEN",
+    "group": "stationary",
+    "category": "Pens & Notebooks",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product11.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 13,
+    "name": "Office file combo set",
+    "group": "stationary",
+    "category": "Files & Folders",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product12.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 14,
+    "name": "Marker combo sets Premium",
+    "group": "stationary",
+    "category": "Art & Craft",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product13.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 15,
+    "name": "Graph sheets",
+    "group": "stationary",
+    "category": "Pens & Notebooks",
+    "price": 27,
+    "image": "Blinkitimages/productimages/product14.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 16,
+    "name": "Mechanical Pencil sets",
+    "group": "stationary",
+    "category": "Pens & Notebooks",
+    "price": 29,
+    "image": "Blinkitimages/productimages/product15.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 17,
+    "name": "Ruled / Unruled Notebooks",
+    "group": "stationary",
+    "category": "Pens & Notebooks",
+    "price": 33,
+    "image": "Blinkitimages/productimages/product16.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  },
+  {
+    "id": 18,
+    "name": "Courier Bags",
+    "group": "stationary",
+    "category": "Computer Accessories",
+    "price": 50,
+    "image": "Blinkitimages/productimages/product17.png",
+    "offerText": "25% Big Offer Coming Soon",
+    "stockStatus": "InStock"
+  }
+]

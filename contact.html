@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="cssfiles/contact.css">
+
+    <!-- Google Font: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container-fluid">
+
+      <!-- LOGO -->
+      <div class="d-flex align-items-center me-4">
+        <img src="Blinkitimages/logo.png" width="90" alt="Logo" class="me-2">
+      </div>
+
+      <!-- COLLAPSIBLE NAV LINKS -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="nav-container mx-auto">
+          <!-- First row: menu links + icons -->
+          <div class="nav-row">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="product.html">Shopnow</a>
+            <a class="nav-link" href="stationary.html">Categories</a>
+            <a class="nav-link" href="blog.html">Blogs</a>
+            <a class="nav-link active" href="contact.html">Contact Us</a>
+            <a class="nav-link" href="about.html">About Us</a>
+
+            <!-- Right icons + profile -->
+            <div class="navbar-items icons-shift">
+
+              <div class="icon-btn" title="Notifications" onclick="togglePopup()"><i class="bi bi-bell"></i></div>
+               <a href="cart.html"><div class="icon-btn" title="Cart"><i class="bi bi-cart"></i></div></a>
+              <a href="whislist.html"><div class="icon-btn" title="Wishlist"><i class="bi bi-heart"></i></div></a>
+              <a href="query.html"><div class="icon-btn" title="Support"><i class="bi bi-headphones"></i></div></a>
+
+              <!-- Profile Section -->
+              <div class="profile-section">
+                <a href="personalinformation.html"><img src="Blinkitimages/navprofile.png" alt="Profile" class="profile-img"></a>
+                <div class="profile-name-email">
+                  <div class="profile-name">David.R</div>
+                  <div class="profile-email">David@gmail.com</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Second row: search bar -->
+          <div class="search-bar mt-2">
+            Search Products
+            <div class="search-icon">
+              <i class="bi bi-search"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Popup for Notifications -->
+  <div id="notificationPopup" class="popup">
+    <h5>Order Delivered:</h5>
+    <p>Your order has been delivered successfully!</p>
+    <p>Delivered! Hope you enjoy your purchase.</p>
+    <p>Order Completed! Thank you for shopping with us.</p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+
+    <div class="contact-wrapper">
+        <h4 class="section-heading">Contact us</h4>
+
+        <div class="top-banner mb-4">
+            <div class="row g-0 align-items-center">
+                <div class="col-md-3">
+                    <img src="Blinkitimages/contactimages/contact1.png" class="img-fluid" alt="">
+                </div>
+                <div class="col-md-9 p-3">
+                    <p class="fw-bold mb-1">
+                        Have questions about Delivery? Need support or want to partner with us?
+                    Our team is ready to assist you anytime.</p>
+                </div>
+            </div>
+        </div>
+
+        <p>
+            Need support with your order, delivery, or account? Our team is always ready to assist you.
+            Whether it’s a question, feedback, or a concern — reach out anytime.
+        </p>
+
+        <div class="row">
+
+            <div class="col-md-7">
+
+                <div class="support-box">
+                    <h6>Phone Support <i class="fa-solid fa-phone ms-1 text-dark"></i></h6>
+                    <p class="mb-0">
+                        +91 98765 43210
+                        <small class="d-block">(Mon–Sat, 9 AM – 7 PM IST)</small>
+                    </p>
+                </div>
+
+                <div class="support-box">
+                    <h6>Email Support <i class="fa-regular fa-envelope ms-1 text-dark"></i></h6>
+                    <p class="mb-1">
+                        support@ecom.com <small>(Product help)</small>
+                    </p>
+                    <p class="mb-0">
+                        business@ecom.com <small>(Partnerships)</small>
+                    </p>
+                </div>
+
+                <!-- Follow On Section -->
+                <div class="mt-4">
+                    <p class="fw-semibold mb-2">Follow on :</p>
+
+                    <div class="d-flex justify-content-center text-center gap-4 social-box-row mt-4">
+
+                        <!-- Facebook -->
+                        <div class="social-box">
+                            <i class="fa-brands fa-facebook-f facebook-icon"></i>
+                           
+                        </div>
+
+                        <!-- Instagram -->
+                        <div class="social-box">
+                            <i class="fa-brands fa-instagram instagram-icon"></i>
+                            
+                        </div>
+
+                        <!-- Twitter -->
+                        <div class="social-box">
+                            <i class="fa-brands fa-twitter -icon"></i>
+                           
+                        </div>
+
+                        <!-- YouTube -->
+                        <div class="social-box">
+                            <i class="fa-brands fa-youtube youtube-icon"></i>
+                          
+                        </div>
+
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="col-md-5 text-center mt-4 mt-md-0">
+                <img src="Blinkitimages/contactimages/contact2.png" class="phone-img" alt="">
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="site-footer">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+      <!-- Logo -->
+      <div class="col-12 col-md-2">
+  <div class="footer-logo-wrap">
+          <!-- Replace with your logo path -->
+          <img src="Blinkitimages/logo.png" alt="Delivery Partner Logo">
+          <div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Home -->
+      <div class="col-6 col-md-2">
+        <div class="footer-title">Home</div>
+        <ul class="footer-links">
+          <li><a href="#">Shopnow</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">About us</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-6 col-md-2">
+        <div class="footer-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Customer service</a></li>
+          <li><a href="#">My account</a></li>
+          <li><a href="#">Return</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Support -->
+      <div class="col-12 col-md-3">
+        <div class="footer-title">Customer Support :</div>
+        <div class="mb-1">support@Deliverypartner.in</div>
+        <div class="mb-1">+91 1800-202-2020</div>
+        <div class="mb-1">Ecom delivery Technologies Pvt. Ltd.</div>
+        <div>
+          #45, Tech Park, Bengaluru, India
+          <i class="bi bi-geo-alt-fill location-dot"></i>
+        </div>
+      </div>
+
+      <!-- Follow Us -->
+     <div class="col-12 col-md-2 ms-md-auto">
+        <div class="footer-title">Follow Us</div>
+        <div class="social-boxes">
+          <a class="social-box" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a class="social-box" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a class="social-box" href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 ECOM DELIVERY PARTNER. All rights reserved.
+  </div>
+  </footer>
+
+
+    <script src="product.js"></script>
+
+</body>
+
+</html>

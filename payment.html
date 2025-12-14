@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payment option</title>
+  <link rel="stylesheet" href="cssfiles/payment.css">
+   <!-- Google Font: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Font Awesome (for arrows / plus) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+</head>
+
+<body data-page="paymentOption">
+
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container-fluid">
+
+      <!-- LOGO -->
+      <div class="d-flex align-items-center me-4">
+        <img src="Blinkitimages/logo.png" width="90" alt="Logo" class="me-2">
+      </div>
+
+      <!-- COLLAPSIBLE NAV LINKS -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <div class="nav-container mx-auto">
+          <!-- First row: menu links + icons -->
+          <div class="nav-row">
+            <a class="nav-link" href="index.html">Home</a>
+            <a class="nav-link" href="product.html">Shopnow</a>
+            <a class="nav-link" href="stationary.html">Categories</a>
+            <a class="nav-link" href="blog.html">Blogs</a>
+            <a class="nav-link" href="contact.html">Contact Us</a>
+            <a class="nav-link" href="about.html">About Us</a>
+
+            <!-- Right icons + profile -->
+            <div class="navbar-items icons-shift">
+
+              <div class="icon-btn" title="Notifications" onclick="togglePopup()"><i class="bi bi-bell"></i></div>
+               <a href="cart.html"><div class="icon-btn" title="Cart"><i class="bi bi-cart"></i></div></a>
+              <a href="whislist.html"><div class="icon-btn" title="Wishlist"><i class="bi bi-heart"></i></div></a>
+              <a href="query.html"><div class="icon-btn" title="Support"><i class="bi bi-headphones"></i></div></a>
+
+              <!-- Profile Section -->
+              <div class="profile-section">
+                <a href="personalinformation.html"><img src="Blinkitimages/navprofile.png" alt="Profile" class="profile-img"></a>
+                <div class="profile-name-email">
+                  <div class="profile-name">David.R</div>
+                  <div class="profile-email">David@gmail.com</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Second row: search bar -->
+          <div class="search-bar mt-2">
+            Search Products
+            <div class="search-icon">
+              <i class="bi bi-search"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Popup for Notifications -->
+  <div id="notificationPopup" class="popup">
+    <h5>Order Delivered:</h5>
+    <p>Your order has been delivered successfully!</p>
+    <p>Delivered! Hope you enjoy your purchase.</p>
+    <p>Order Completed! Thank you for shopping with us.</p>
+    <button onclick="closePopup()">Close</button>
+  </div>
+
+
+  <div class="container mt-4">
+    <h3 class="payment-title fw-bold">Payment option</h3>
+
+    <!-- Step indicator -->
+    <div class="step-box mb-3">
+      <div>
+        <input type="radio" disabled>
+        <label>Product card</label>
+      </div>
+
+      <div>
+        <input type="radio" disabled>
+        <label>Check out page</label>
+      </div>
+
+      <div>
+        <input type="radio" checked>
+        <label>Payment page</label>
+      </div>
+    </div>
+
+    <!-- Payment card -->
+    <div class="payment-card mb-3">
+      <div class="payment-left">
+        <img src="Blinkitimages/paymentimages/payment1.png" alt="Delivery Illustration">
+      </div>
+
+      <div class="payment-right">
+        <div class="payment-right-header">
+          Choose your Payment &amp; Receive the Product
+        </div>
+
+        <div class="payment-right-sub">
+          One tap to Pay →
+        </div>
+
+        <div class="payment-option active" data-method="G-PAY">
+          <div class="payment-option-left">
+            <img src="Blinkitimages/paymentimages/payment2.png" alt="Google Pay">
+            <span>Google pay Payment</span>
+          </div>
+        </div>
+
+        <div class="payment-option" data-method="UPI">
+          <div class="payment-option-left">
+            <img src="Blinkitimages/paymentimages/payment3.png" alt="UPI">
+            <span>UPI Payment Gateway</span>
+          </div>
+        </div>
+
+        <div class="payment-option" data-method="DEBIT">
+          <div class="payment-option-left">
+            <img src="Blinkitimages/paymentimages/payment4.png" alt="Debit Card">
+            <span>Debit Payment Gateway</span>
+          </div>
+        </div>
+
+        <div class="payment-option" data-method="COD">
+          <div class="payment-option-left">
+            <img src="Blinkitimages/paymentimages/payment5.png" alt="Cash on Delivery">
+            <span>Cash on Delivery ( COD )</span>
+          </div>
+        </div>
+
+        <div class="total-row">
+          Payable Amount: <span id="payment-total">₹0.00</span>
+        </div>
+
+        <button class="confirm-btn" id="confirmPaymentBtn">
+          Confirm Payment
+        </button>
+        <div class="clearfix"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Popup overlay -->
+  <div id="gpayOverlay"></div>
+
+  <!-- Google Pay popup -->
+  <div id="gpayPopup">
+    <div class="d-flex justify-content-between align-items-center mb-2">
+      <h5>Enter Google Pay Details</h5>
+      <button type="button" id="gpayCloseBtn">&times;</button>
+    </div>
+
+    <div class="mb-2">
+      <label for="gpay-name">Name</label>
+      <input id="gpay-name" class="form-control" placeholder="Enter Your Name">
+    </div>
+
+    <div class="mb-2">
+      <label for="gpay-id">Enter Google pay ID</label>
+      <input id="gpay-id" class="form-control" placeholder="@someonebank ID">
+    </div>
+
+    <div class="mb-2">
+      <label for="gpay-amount">Amount</label>
+      <input id="gpay-amount" class="form-control" placeholder="₹ 0.00">
+    </div>
+
+    <div class="mb-2">
+      <label>Pay with</label>
+      <div class="gpay-row">
+        <i class="fa-brands fa-google-pay fa-lg"></i>
+        <span>Google PAY</span>
+        <img src="images/gpay.png" alt="GPay">
+      </div>
+    </div>
+
+    <div class="modal-footer-row">
+      <span></span>
+      <button id="gpayProceedBtn">Proceed to Payment</button>
+    </div>
+  </div>
+
+  <footer class="site-footer mt-5">
+  <div class="container">
+    <div class="row g-4 align-items-start">
+      <!-- Logo -->
+      <div class="col-12 col-md-2">
+  <div class="footer-logo-wrap">
+          <!-- Replace with your logo path -->
+          <img src="Blinkitimages/logo.png" alt="Delivery Partner Logo">
+          <div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Home -->
+      <div class="col-6 col-md-2">
+        <div class="footer-title">Home</div>
+        <ul class="footer-links">
+          <li><a href="#">Shopnow</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">About us</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-6 col-md-2">
+        <div class="footer-title">Services</div>
+        <ul class="footer-links">
+          <li><a href="#">Customer service</a></li>
+          <li><a href="#">My account</a></li>
+          <li><a href="#">Return</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Customer Support -->
+      <div class="col-12 col-md-3">
+        <div class="footer-title">Customer Support :</div>
+        <div class="mb-1">support@Deliverypartner.in</div>
+        <div class="mb-1">+91 1800-202-2020</div>
+        <div class="mb-1">Ecom delivery Technologies Pvt. Ltd.</div>
+        <div>
+          #45, Tech Park, Bengaluru, India
+          <i class="bi bi-geo-alt-fill location-dot"></i>
+        </div>
+      </div>
+
+      <!-- Follow Us -->
+     <div class="col-12 col-md-2 ms-md-auto">
+        <div class="footer-title">Follow Us</div>
+        <div class="social-boxes">
+          <a class="social-box" href="#" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a class="social-box" href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a class="social-box" href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-divider"></div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2025 ECOM DELIVERY PARTNER. All rights reserved.
+  </div>
+</footer>
+
+  <script src="product.js"></script>
+</body>
+</html>
